@@ -37,5 +37,5 @@
 </p>
 
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=a6dur&theme=graywhite" alt="a6dur" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?username=a6dur&show_icons=true&locale=en&theme=onedark" alt="a6dur" />
 </p>
